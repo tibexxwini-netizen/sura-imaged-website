@@ -1,3 +1,4 @@
+index.html
 <!DOCTYPE html>
 <html>
   <head>
@@ -8,7 +9,7 @@
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
-{
+package.json{
   "name": "sura-image",
   "version": "1.0.0",
   "scripts": {
@@ -24,19 +25,19 @@
     "@vitejs/plugin-react": "^4.0.0"
   }
 }
-import { defineConfig } from 'vite'
+vite.config.jsimport { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()]
 })
-import React from "react";
+src/main.jsximport React from "react";
 import ReactDOM from "react-dom/client";
 import App from "./App";
 import "./index.css";
 
 ReactDOM.createRoot(document.getElementById("root")).render(<App />);
-function App() {
+src/App.jsxfunction App() {
   return (
     <div>
       <h1>Sura Image</h1>
@@ -46,7 +47,16 @@ function App() {
 }
 
 export default App;
-body {
+function App() {
+  return (
+    <div>
+      <h1>Sura Image</h1>
+      <p>Where Every Frame Becomes Timeless</p>
+    </div>
+  );
+}
+
+export default App;body {
   margin: 0;
   background: black;
   color: white;
